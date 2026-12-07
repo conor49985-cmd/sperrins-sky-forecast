@@ -1,39 +1,39 @@
 :Product: 27-day Space Weather Outlook Table 27DO.txt
-:Issued: 2026 Nov 30 0508 UTC
+:Issued: 2026 Dec 07 0344 UTC
 # Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
 # Product description and SWPC contact on the Web
 # https://www.swpc.noaa.gov/content/subscription-services
 #
 #      27-day Space Weather Outlook Table
-#                Issued 2026-11-30
+#                Issued 2026-12-07
 #
 #   UTC      Radio Flux   Planetary   Largest
 #  Date       10.7 cm      A Index    Kp Index
-2026 Nov 30     105           8          3
-2026 Dec 01     110           5          2
-2026 Dec 02     110           5          2
-2026 Dec 03     105           5          2
-2026 Dec 04     105          25          5
-2026 Dec 05     110          20          4
-2026 Dec 06     110          15          4
-2026 Dec 07     110          10          3
-2026 Dec 08     110           5          2
-2026 Dec 09     105           5          2
-2026 Dec 10     110           5          2
-2026 Dec 11     120           5          2
-2026 Dec 12     115           5          2
-2026 Dec 13     110           5          2
-2026 Dec 14     105           5          2
-2026 Dec 15     100          10          3
-2026 Dec 16     105          15          4
-2026 Dec 17     100           5          2
-2026 Dec 18      95           5          2
-2026 Dec 19      95           5          2
-2026 Dec 20      95           5          2
-2026 Dec 21      95           5          2
-2026 Dec 22      95           5          2
-2026 Dec 23     100           5          2
-2026 Dec 24     100           5          2
-2026 Dec 25     105          20          4
-2026 Dec 26     105          15          4
+2026 Dec 07     135           8          3
+2026 Dec 08     135           8          3
+2026 Dec 09     130          12          4
+2026 Dec 10     130           8          3
+2026 Dec 11     125           5          2
+2026 Dec 12     125           5          2
+2026 Dec 13     120          12          4
+2026 Dec 14     115          10          3
+2026 Dec 15     110          10          3
+2026 Dec 16     115           5          2
+2026 Dec 17     120           5          2
+2026 Dec 18     120           5          2
+2026 Dec 19     125           5          2
+2026 Dec 20     125           5          2
+2026 Dec 21     125           5          2
+2026 Dec 22     130           5          2
+2026 Dec 23     130           5          2
+2026 Dec 24     120           5          2
+2026 Dec 25     125          20          5
+2026 Dec 26     130          15          4
+2026 Dec 27     130           8          3
+2026 Dec 28     130           5          2
+2026 Dec 29     125           5          2
+2026 Dec 30     120           5          2
+2026 Dec 31     120          10          3
+2027 Jan 01     115           8          3
+2027 Jan 02     115           8          3
 
