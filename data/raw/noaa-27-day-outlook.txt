@@ -1,32 +1,25 @@
 :Product: 27-day Space Weather Outlook Table 27DO.txt
-:Issued: 2026 Dec 14 0230 UTC
+:Issued: 2026 Dec 21 0103 UTC
 # Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
 # Product description and SWPC contact on the Web
 # https://www.swpc.noaa.gov/content/subscription-services
 #
 #      27-day Space Weather Outlook Table
-#                Issued 2026-12-14
+#                Issued 2026-12-21
 #
 #   UTC      Radio Flux   Planetary   Largest
 #  Date       10.7 cm      A Index    Kp Index
-2026 Dec 14     100          12          4
-2026 Dec 15      95          10          3
-2026 Dec 16      93           8          3
-2026 Dec 17      90          12          4
-2026 Dec 18      90          10          3
-2026 Dec 19      95           5          2
-2026 Dec 20      98           5          2
-2026 Dec 21     105           5          2
-2026 Dec 22     115           5          2
-2026 Dec 23     115           5          2
-2026 Dec 24     110           5          2
-2026 Dec 25     120          20          5
-2026 Dec 26     130          15          4
-2026 Dec 27     130           8          3
-2026 Dec 28     130           5          2
-2026 Dec 29     125           5          2
-2026 Dec 30     120           5          2
-2026 Dec 31     120          10          3
+2026 Dec 21      80          25          5
+2026 Dec 22      78          15          4
+2026 Dec 23      78           5          2
+2026 Dec 24      78           5          2
+2026 Dec 25      82           8          3
+2026 Dec 26      84          15          4
+2026 Dec 27      84           8          3
+2026 Dec 28      90           5          2
+2026 Dec 29     100           5          2
+2026 Dec 30     110           5          2
+2026 Dec 31     120          10          4
 2027 Jan 01     125           8          3
 2027 Jan 02     125           8          3
 2027 Jan 03     120           5          2
@@ -36,4 +29,11 @@
 2027 Jan 07     110           8          3
 2027 Jan 08     105           8          3
 2027 Jan 09     105           5          2
+2027 Jan 10     100          12          4
+2027 Jan 11      95          12          4
+2027 Jan 12      90           5          2
+2027 Jan 13      85           5          2
+2027 Jan 14      85           5          2
+2027 Jan 15      85           5          2
+2027 Jan 16      85           5          2
 
